@@ -3,3 +3,5 @@
 [Hackathon involving LSP](https://developers.redhat.com/blog/2016/08/01/a-week-of-hacking-the-java-language-server/)
 
 [Devoxx + LSP](http://melb.enix.org/general/back-to-the-future-eclipse-converge-devoxx-us/)
+
+[Reference implementation of LSP](https://github.com/eclipse/eclipse.jdt.ls)
