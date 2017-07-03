@@ -4,4 +4,6 @@
 
 [Devoxx + LSP](http://melb.enix.org/general/back-to-the-future-eclipse-converge-devoxx-us/)
 
-[Reference implementation of LSP](https://github.com/eclipse/eclipse.jdt.ls)
+[Reference implementation of LSP in Java](https://github.com/eclipse/eclipse.jdt.ls)
+
+[Language Server for Go built by Sourcegraph](https://github.com/sourcegraph/go-langserver)
